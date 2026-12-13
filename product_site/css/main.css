@@ -13,72 +13,72 @@ This is the main CSS file for the Recyclopedia website. It contains the styles f
 /* Setting the font family and background color for the entire website. */
 body {
     font-family: Helvetica, Arial, sans-serif;
-    background-color: #212020;
+    background-color: #1e2a25;
 }
 
 /* Setting the color for the <hr> elements on the website. */
 hr {
-    border: 1px solid #9e9d9d;
+    border: 1px solid #5f8571;
 }
 
 /* Setting the styles for the page titles on the website. */
 #page-title {
     font-size: 24px;
     font-weight: bold;
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: Times, Arial, sans-serif;
     text-align: center;
-    color: #D6CFC7;
+    color: #2f4a3a;
 }
 
 /* Setting the font colors for the different elements on the website. */
 p {
-    color: #b5b5b5;
+    color: #d3ddd6;
 }
 
 li {
-    color: #b5b5b5;
+    color: #d3ddd6;
 }
 
 h1 {
-    color: #b5b5b5;
+    color: #b5d8bb;
 }
 
 h2 {
-    color: #b5b5b5;
+    color: #a3cdb0;
 }
 
 h3 {
-    color: #b5b5b5;
+    color: #e0c283;
 }
 
 h4 {
-    color: #b5b5b5;
+    color: #e0c283;
 }
 
 /* Setting the styles for the links on the website. */
 a {
-    color: #b5c7eb;
+    color: #8cc8d6;
     text-decoration: none;
 }
 
 a:visited {
-    color: #dab1da;
+    color: #cfa6cc;
 }
 
 A:hover {
-    color: #b5c7eb;
+    color: #b0e0ea;
     text-decoration: underline;
 }
 
 /* Setting the font color for the table on the website. */
 table {
-    color: #b5b5b5;
+    color: #d3ddd6;
 }
 
 /* Setting the styles for the form on the website. */
 form {
-    color: #b5b5b5;
-    background-color: #2d2d2d;
+    color: #d3ddd6;
+    background-color: #24322d;
     border-radius: 8px;
     padding: 10px;
     text-align: left;
@@ -95,10 +95,10 @@ input[type="text"] {
     padding: 10px;
     margin-top: 5px;
     box-sizing: border-box;
-    border: 1px solid #666666;
+    border: 1px solid #5f8571;
     border-radius: 6px;
-    background-color: #2a2a2a;
-    color: #DDD8D0;
+    background-color: #1c2b24;
+    color: #f2efe4;
 }
 
 input[type="email"] {
@@ -106,10 +106,10 @@ input[type="email"] {
     padding: 10px;
     margin-top: 5px;
     box-sizing: border-box;
-    border: 1px solid #666666;
+    border: 1px solid #5f8571;
     border-radius: 6px;
-    background-color: #2a2a2a;
-    color: #DDD8D0;
+    background-color: #1c2b24;
+    color: #f2efe4;
 }
 
 input[type="password"] {
@@ -117,16 +117,16 @@ input[type="password"] {
     padding: 10px;
     margin-top: 5px;
     box-sizing: border-box;
-    border: 1px solid #666666;
+    border: 1px solid #5f8571;
     border-radius: 6px;
-    background-color: #2a2a2a;
-    color: #DDD8D0;
+    background-color: #1c2b24;
+    color: #f2efe4;
 }
 
 input[type="file"] {
     width: 100%;
     margin-top: 5px;
-    color: #DDD8D0;
+    color: #f2efe4;
 }
 
 textarea {
@@ -134,10 +134,10 @@ textarea {
     padding: 10px;
     margin-top: 5px;
     box-sizing: border-box;
-    border: 1px solid #666666;
+    border: 1px solid #5f8571;
     border-radius: 6px;
-    background-color: #2a2a2a;
-    color: #DDD8D0;
+    background-color: #1c2b24;
+    color: #f2efe4;
 }
 
 
@@ -145,16 +145,16 @@ button {
     display: block;
     margin: 25px auto 0;
     padding: 10px 24px;
-    border: #202020;
+    border: #10261a;
     border-radius: 6px;
-    background-color: #6FBF73;
-    color: #202020;
+    background-color: #e0a94a;
+    color: #10261a;
     font-size: 16px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #8ad68e;
+    background-color: #f0c070;
 }
 
 /* Creating a class for centering text. */
@@ -165,17 +165,17 @@ button:hover {
 /* Creating a header class for the website that will store the name of the site, the logo, and navigation links. */
 .header {
     overflow: auto;
-    background-color: #2b2a2a;
+    background-color: #cab6b4;
     padding: 0px;
     font-size: 35px;
     text-align: center;
-    color: white;
+    color: #2f2f2a;
 }
 
 /* Styling links in the header. */
 .header a {
     float: right;
-    color: white;
+    color: #2f2f2a;
     font-family: "Times New Roman", Times, serif;
     font-size: 15px;
     padding: 5px;
@@ -183,7 +183,7 @@ button:hover {
 
 .header p {
     text-align: center;
-    color: #dcd4bd;
+    color: #5a4a30;
     font-family: 'Open Sans', sans-serif;
     font-size: 16px;
     padding: 5px;
@@ -200,11 +200,11 @@ button:hover {
 
 /* Creating a class for the active link in the header. Basically the link of the site they are on will be green. */
 .header a.active {
-    color: #6FBF73;
+    color: #2f7d4a;
 }
 
 .header a:hover {
-    color: #6f9fbf;
+    color: #8a5a2b;
     text-decoration: underline;
 }
 
@@ -213,6 +213,7 @@ button:hover {
     font-family: "Times New Roman", Times, serif;
     font-size: 25px;
     margin-top: 50px;
+    color: #2f4a3a;
 }
 
 /* Creating a class for the content of the website. This will be used to style the main content of the website. */
@@ -221,7 +222,7 @@ button:hover {
     float: left;
     width: 75%;
     margin: 10px;
-    background-color: #3a3a3a;
+    background-color: #2c3d35;
     border-radius: 10px;
 }
 
@@ -247,8 +248,8 @@ img {
     padding: 20px;
     margin-top: 10px;
     box-sizing: border-box;
-    background-color: #3a3a3a;
-    color: #DDD8D0;
+    background-color: #33463d;
+    color: #eef3e6;
     border-radius: 10px;
 }
 
@@ -274,5 +275,41 @@ img {
         margin: 10px;
         padding: 20px;
         box-sizing: border-box;
+    }
+}
+@media only screen and (min-width: 2000px) {
+    #page-title {
+        font-size: 28px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .header p {
+        font-size: 16px;
+    }
+
+    .header a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    p{
+        font-size: 14px;
+    }
+    li {
+        font-size: 14px;
     }
 }
